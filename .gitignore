@@ -1,0 +1,76 @@
+# Wordpress - ignore core, configuration, examples, uploads and logs.
+# https://github.com/github/gitignore/blob/main/WordPress.gitignore
+
+# Core
+#
+# Note: if you want to stage/commit WP core files
+# you can delete this whole section/until Configuration.
+/wp-content/index.php
+/wp-content/languages
+/wp-content/plugins/index.php
+/wp-content/themes/index.php
+/wp-content/advanced-cache.php
+/wp-content/cache/*
+/wp-content/ewww/*
+/wp-content/languages/wpml/*
+/wp-content/logs/
+/wp-content/themes/*/*.log
+/wp-content/themes/*/.DS_Store
+/wp-content/themes/*/.sass-cache
+/wp-content/themes/*/css
+/wp-content/themes/*/packaged
+/wp-content/themes/*/thumbs.db
+/wp-content/themes/*/wpcs
+/wp-content/themes/*/assets/backend/backend.css
+/wp-content/themes/*/assets/backend/backend.css.map
+/wp-content/themes/*/assets/components/
+/wp-content/themes/*/assets/fonts/icons/skelfont*
+/wp-content/themes/*/assets/javascript/
+/wp-content/themes/*/assets/stylesheets/
+/wp-content/themes/*/bower_components
+/wp-content/themes/*/node_modules
+/wp-content/upgrade/
+/wp-content/uploads/
+/wp-content/wflogs/*
+/wp-content/wp-rocket-config
+
+/license.txt
+/readme.html
+
+# Configuration
+wp-config.php
+
+# Example themes
+/wp-content/themes/twenty*/
+
+# Example plugin
+/wp-content/plugins/hello.php
+
+# Uploads
+/wp-content/uploads/
+
+# Log files
+*.log
+
+# htaccess
+/.htaccess
+
+# All plugins
+#
+# Note: If you wish to whitelist plugins,
+# uncomment the next line
+#/wp-content/plugins
+
+# All themes
+#
+# Note: If you wish to whitelist themes,
+# uncomment the next line
+#/wp-content/themes
+
+# Ignore others specific files/folders
+*:Zone-Identifier
+*:OECustomProperty
+*.log
+.DS_Store
+.sass-cache
+thumbs.db
