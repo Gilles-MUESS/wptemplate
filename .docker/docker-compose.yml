@@ -2,7 +2,7 @@ services:
   wordpress:
     build:
       context: ./wordpress
-    image: wordpress:latest
+    image: ${COMPOSE_PROJECT_NAME}-wordpress:latest
     depends_on:
       - db
     restart: unless-stopped
